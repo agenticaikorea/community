@@ -13,7 +13,7 @@
 
 | 이름 | 역할 | GitHub | 메일 |
 |---|---|---|---|
-| 최보현 | 리드 | | bohyun@agenticaikorea.org |
+| 최보현 | 리드 | [Brilly-Bohyun](https://github.com/Brilly-Bohyun) | bohyun@agenticaikorea.org |
 
 ## 문의
 
