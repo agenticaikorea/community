@@ -9,7 +9,7 @@ Agentic AI Korea의 행동 강령, 역할, 운영진 정보를 두는 공개 저
 |---|---|
 | `README.md` | 저장소 소개와 문서 목록 |
 | `code-of-conduct.md` | AAIF 행동 강령을 따른다는 선언과 신고 연락처 |
-| `community-membership.md` | 참여자, 멤버, 리더, 운영진의 역할과 혜택, 대화 채널(카카오톡, 디스코드) |
+| `community-membership.md` | 참여자, 멤버, 리더, 운영진의 역할과 혜택, 역할 이름 대응표(영어, GitHub, 디스코드), 대화 채널(카카오톡, 디스코드) |
 | `organizers.md` | 운영진과 리더 명단. GitHub 조직 멤버 관리의 원본이다 |
 | `organizer-mail.md` | 커뮤니티 메일 주소의 동작 방식과 Gmail 보내기 설정 |
 
